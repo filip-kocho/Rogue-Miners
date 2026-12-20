@@ -1,133 +1,91 @@
-# Rogue Miners
+<div align="center">
 
-> **A strategic worker-placement board game of mining, guilds, theft, and reputation.**
+<a href="https://filip-kocho.github.io/Rogue-Miners/RogueMiners.html"><img src=".github/assets/banner.png" alt="Rogue Miners: Mine by day, steal and sabotage by night" width="100%"></a>
 
-## Overview
+<a href="https://filip-kocho.github.io/Rogue-Miners/RogueMiners.html"><img src="https://img.shields.io/badge/Play-in%20your%20browser-f08a3c?style=flat-square&labelColor=1a1030" alt="Play in your browser"></a> <img src="https://img.shields.io/badge/Players-2%E2%80%934-4b3b73?style=flat-square&labelColor=1a1030" alt="Players: 2–4"> <img src="https://img.shields.io/badge/Built%20with-JavaScript-4b3b73?style=flat-square&labelColor=1a1030" alt="Built with: JavaScript"> <img src="https://img.shields.io/badge/Status-in%20playtesting-4b3b73?style=flat-square&labelColor=1a1030" alt="Status: in playtesting">
 
-**Rogue Miners** is a competitive board game for **2–4 players** where rival mining guilds fight for wealth and prestige in a dangerous underground world. During the day, players manage their workforce, mine valuable gems, negotiate with powerful guilds, and expand their economic engine. When night falls, thieves emerge from the shadows to steal resources, sabotage opponents, and manipulate the balance of power.
+**[Play now](https://filip-kocho.github.io/Rogue-Miners/RogueMiners.html)** · [How to play](#how-to-play) · [Run it yourself](#run-it-yourself) · [Development](#development)
 
-The game combines **worker placement**, **resource management**, **engine building**, **deck building**, and **high player interaction** into a tactical experience where every decision has consequences.
+</div>
 
----
+## About
 
-## Core Mechanics
+> *Honest work by day. Honest-ish work by night.*
 
-* ⛏️ Worker Placement
-* 💎 Resource Management
-* 🃏 Deck Building
-* ⚙️ Engine Building
-* 🌙 Day & Night Action System
-* 🗡️ Stealing, Sabotage & Guarding
-* ⚖️ Reputation (Evidence) Management
-* 🤝 Guild Progression
-* 🎯 Multiple Strategic Paths to Victory
+Beneath the five shifting suns of the old mountain lie veins of gems so bright they glow through the rock. Rival mining guilds came for honest work: dig by Sunrise, trade at Noon, sign the Bank's contracts by Sunset.
 
----
+Roll your miners and assign them across the five shifts of the day — Sunrise, Morning, Noon, Afternoon and Sunset — to mine gems, fulfil Bank contracts, recruit Bandits, trade at the Market and plan at the Tavern. At night, play thief cards to steal, sabotage and guard, while keeping your reputation clean enough to win.
 
-## Gameplay
+| Players | 2–4 |
+| --- | --- |
+| **Type** | Worker placement, Deck building |
+| **Ways to play** | Shared screen<br>Computer players<br>Local network, in the portable Windows version |
+| **Built with** | JavaScript, HTML, CSS |
 
-Each round is divided into four phases:
+## Screenshots
 
-### Planning
-
-* Draw action cards
-* Roll and assign miners
-* Prepare day and night actions
-* Perform free actions
-
-### Day Shift
-
-Players resolve actions across five daily transitions:
-
-* Sunrise
-* Morning
-* Noon
-* Afternoon
-* Sunset
-
-During these shifts they can:
-
-* Mine gems
-* Complete Bank Contracts
-* Recruit Bandits
-* Visit the Market
-* Recruit Thieves
-* Complete Tavern activities
-
-### Night Shift
-
-The underground becomes far more dangerous.
-
-Players activate thief cards to:
-
-* Steal gems
-* Sabotage opponents
-* Guard their own operations
-* Increase or reduce their reputation
-
-### Clearing
-
-The board is refreshed, markets restocked, and the next round begins.
-
----
+| Planning the five shifts of the day | Choose your rival guilds |
+| --- | --- |
+| <img src=".github/assets/screenshot-2.jpg" alt="Planning the five shifts of the day"> | <img src=".github/assets/screenshot-1.jpg" alt="Choose your rival guilds"> |
 
 ## Features
 
-* Five unique mining sectors
-* Dynamic card engine
-* Interactive player economy
-* Permanent Bandit and Thief guilds
-* Risk vs reward reputation system
-* Multiple victory strategies
-* High replayability
+- Two sides to every round: honest work by day, thieves by night
+- Five mining sectors and five shifts in each day
+- Permanent Bandit and Thief guilds
+- A reputation system that makes every crime a risk
+- Several different ways to win
 
----
+## How to play
 
-## Current Status
+1. **Planning.** Draw action cards, roll your miners and assign them.
+2. **Day Shift.** From Sunrise to Sunset, mine gems, complete Bank contracts, recruit Bandits, and visit the Market and the Tavern.
+3. **Night Shift.** Play thief cards to steal, sabotage and guard.
+4. **Clearing.** The board refreshes and the next round begins.
 
-🚧 **In Active Development**
+Full rules: [Rogue Miners Rulebook](https://filip-kocho.github.io/Rogue-Miners/RogueMiners_Rulebook.html).
 
-This repository contains the digital prototype used to rapidly playtest mechanics, balance gameplay, and iterate on the design before producing the physical board game.
+## Run it yourself
 
-Current work includes:
+The quickest way is to **[play online](https://filip-kocho.github.io/Rogue-Miners/RogueMiners.html)**. To run your own copy:
 
-* Main board redesign
-* Card balancing
-* Night phase mechanics
-* Reputation system
-* Guild progression
-* Digital playtesting prototype
-* Rulebook development
+Download or clone the repository and open `RogueMiners.html` in a browser. There is nothing to install, and it works without an internet connection.
 
----
+## Development
 
-## Technology
+The game is plain HTML, CSS and JavaScript with no build step. On Windows, two scripts make the extras:
 
-The prototype is built using:
+```powershell
+.\Build-Portable.ps1     # portable Windows version with local-network play
+.\Build-Rulebook.ps1     # printable rulebook
+```
 
-* HTML
-* CSS
-* JavaScript
+### Project structure
 
-No external frameworks are required.
+| Path | What it holds |
+| --- | --- |
+| `RogueMiners.html` | The game |
+| `_data/` | Card data |
+| `_*_icons/`, `_day_shifs/`, `_player_markers/` | Artwork |
+| `sounds/` | Music and sound effects |
+| `RogueMinersLauncher.cs` | Portable Windows launcher |
 
----
+### Documentation
 
-## Project Goals
+- [Design overview: mechanics, phases and goals](docs/DESIGN.md)
 
-The goal of Rogue Miners is to create a highly interactive strategy game where players constantly balance:
+## Status
 
-* Economy vs Risk
-* Growth vs Reputation
-* Cooperation vs Sabotage
-* Short-term gain vs Long-term strategy
+In active development. This digital version is used to playtest and balance the design before the physical board game.
 
-Every decision should feel meaningful, while every player remains engaged throughout the game.
+Found a bug or have an idea? [Open an issue](https://github.com/filip-kocho/Rogue-Miners/issues).
 
----
+## Tekton Games
 
-## License
+Part of **[Tekton Games](https://filip-kocho.github.io/tekton-games/)**, a collection of original strategy board games playable in the browser: [Chronotechnia](https://github.com/filip-kocho/chronotechnia) · [Quantum Flux](https://github.com/filip-kocho/Quantum-Flux) · [Rogue Miners](https://github.com/filip-kocho/Rogue-Miners) · [The Mirrors](https://github.com/filip-kocho/The-Mirrors) · [Tides of Ruin](https://github.com/filip-kocho/Tides-of-Ruin) · [Hesperia](https://github.com/filip-kocho/Hesperia) · [Sephturica](https://github.com/filip-kocho/Sephturica) · [Cardice](https://github.com/filip-kocho/cardice).
 
-This project is currently unpublished and under active development.
+## Credits and license
 
-© Rogue Miners. All rights reserved.
+Music and sound sources: [sounds/SOURCES.md](sounds/SOURCES.md).
+
+Game design, rules and artwork © Filip Kochoski. All rights reserved. You are welcome to play; please ask before reusing or redistributing any part of it.
